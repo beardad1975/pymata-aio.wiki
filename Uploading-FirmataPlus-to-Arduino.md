@@ -1,5 +1,5 @@
-**_FirmataPlus_** is a custom enhanced version of StandardFirmata that is included with this distribution.
-It provides support for:
+**_FirmataPlus_** 是StandardFirmata一個自訂的強化版本，包含在pymata-aio的套件中。
+支援以下功能：
 
 1. HC-SR04 Sonar distance devices
 1. Rotary Encoder
