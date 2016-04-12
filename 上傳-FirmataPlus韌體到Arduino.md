@@ -9,7 +9,7 @@
 
 它是在一個壓縮檔內(zip)。如果從Github下載pyamta_aio並且解壓縮，在FirmataPlus資料夾裡會有個libraries.zip。你也可以直接在[這裡](https://github.com/MrYsLab/pymata-aio/blob/master/FirmataPlus/libraries.zip)下載。點選"view raw" 按鈕就可以下載
 
-打開Arduino IDE，選擇檔案/偏好設定來確認你的_sketchbook_位置。 
+打開Arduino IDE，選擇[檔案/偏好設定]來確認你的_sketchbook_位置。 
 
 ![](https://github.com/beardad1975/pymata-aio/blob/master/documentation/images/arduinoSketchDir.png)
 
