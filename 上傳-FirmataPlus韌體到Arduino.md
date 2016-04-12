@@ -7,7 +7,7 @@
 1. 產生壓電式蜂鳴器音調
 
 
-It is distributed as a zip file. If you downloaded the pyamta_aio distribution from Github and extracted the files, you will find a libraries.zip file in the FirmataPlus directory. You can also directly download it [here](https://github.com/MrYsLab/pymata-aio/blob/master/FirmataPlus/libraries.zip). Click on the "view raw" button to download.
+它是在一個壓縮檔內(zip)。如果從Github下載pyamta_aio並且解壓縮，在FirmataPlus資料夾裡會有個libraries.zip。你也可以直接在[這裡](https://github.com/MrYsLab/pymata-aio/blob/master/FirmataPlus/libraries.zip)下載。點選"view raw" 按鈕就可以下載
 
 Open the Arduino IDE and select File/Preferences to determine your _sketchbook_ location. 
 
